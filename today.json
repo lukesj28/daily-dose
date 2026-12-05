@@ -1,0 +1,237 @@
+{
+  "id": "PMC13826275",
+  "title": "Parental Psychological Control and Adolescent Depressive Symptoms in China: A Three-Wave RI-CLPM with Implications for the Protection of Minors’ Rights",
+  "journal": "Psychology Research and Behavior Management",
+  "fetch_date": "2026-12-05",
+  "publish_date": "2026-11-28",
+  "authors": [
+    "Qingqi Zhang",
+    "Yumeng Liu",
+    "Yifan Liu"
+  ],
+  "license": "This work is published and licensed by Dove Medical Press Limited. The full terms of this license are available at https://www.dovepress.com/terms.php and incorporate the Creative Commons Attribution – Non Commercial (unported, v4.0) License (http://creativecommons.org/licenses/by-nc/4.0/). By accessing the work you hereby accept the Terms. Non-commercial uses of the work are permitted without any further permission from Dove Medical Press Limited, provided the work is properly attributed. For permission for commercial use of this work, please see paragraphs 4.2 and 5 of our Terms (https://www.dovepress.com/terms.php).",
+  "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13826275/",
+  "abstract": "This study examined the longitudinal relationship between adolescent-perceived parental psychological control and depressive symptoms in Chinese adolescents and tested whether core self-evaluations mediate this association, distinguishing between person from within person effects over time. A three-wave study of 647 adolescents from seven Beijing middle schools included in the final analytic sample collected data in June 2025 (T1), October 2025 (T2), and February 2026 (T3). Adolescent-perceived parental psychological control, CSE, and depressive symptoms were assessed via validated self-report scales. CLPM and RI CLPM were estimated to separate between and within person effects. RI CLPM, after accounting for stable between person differences, showed that within person increases in parental psychological control predicted subsequent decreases in CSE and increases in depressive symptoms, and decreases in CSE predicted later increases in depressive symptoms. The within-person indirect effect was significant. Fluctuations in parental psychological control were associated with adolescent depressive symptoms through eroded core self-evaluations. Interventions targeting parenting practices and adolescents’ self-evaluative beliefs may represent important preventive avenues.",
+  "content": [
+    {
+      "type": "heading",
+      "text": "Introduction"
+    },
+    {
+      "type": "paragraph",
+      "text": "Adolescent depression has increasingly been recognized as a salient and persistent public mental health issue. Meta-analytic evidences suggest that approximately 20%–34% of children and adolescents worldwide experience clinically relevant depressive symptoms, with prevalence showing an increasing trend in recent decades., Adolescence is a particularly vulnerable developmental period for the onset and escalation of depressive symptomatology, with substantial implications for academic functioning, interpersonal adaptation, and long-term mental health trajectories. Within this context, family environment has been consistently identified as a central proximal determinant of adolescent emotional adjustment. Parental psychological control—characterized by intrusive, manipulative, and autonomy-undermining parenting behaviors—has been conceptualized as a critical risk factor for adolescent depression through its disruption of psychological autonomy and self-system development. Current findings are mixed, and most studies use cross-sectional or two-wave designs that cannot distinguish stable between-person differences from within-person change over time. Because of this, we still lack a clear picture of the temporal and mechanistic pathways from parental psychological control to adolescent depression. Longitudinal designs that track intra-individual change are needed."
+    },
+    {
+      "type": "heading",
+      "text": "Parental Psychological Control and Depressive Symptoms"
+    },
+    {
+      "type": "paragraph",
+      "text": "Parental psychological control (PPC) is different from behavioral control, which regulates adolescents’ behavior through rules, monitoring, and supervision. PPC refers to parenting that intrudes on children’s thoughts and emotions rather than directly regulating behavior. It is often expressed through guilt induction, love withdrawal, and dismissing the child’s feelings or opinions. These behaviors limit adolescents’ psychological autonomy and reduce their sense of self-direction. Self-determination theory suggests that autonomy is a basic psychological need. When this need is blocked, adolescents are more likely to experience emotional distress. Consistent with this theoretical perspective, a large number of studies have found a positive association between parental psychological control and adolescent depressive symptoms. Adolescents who experience higher levels of psychological control often report more depressive feelings such as sadness, helplessness, and low self-worth, suggesting that the autonomy-undermining nature of psychological control may contribute to poorer psychological well-being. However, findings are not fully consistent across studies. Some longitudinal research suggests that parental psychological control predicts later depressive symptoms. Other studies also find possible reverse effects, where adolescents with more depressive symptoms may also experience increased psychological control from parents.,"
+    },
+    {
+      "type": "paragraph",
+      "text": "Moreover, adolescents’ perceptions of parental psychological control may fluctuate over time as family interactions change. These fluctuations may be meaningful because temporary increases in psychological control could contribute to subsequent changes in adolescents’ depressive symptoms. Distinguishing such within-person processes from stable between-person differences is therefore important for understanding how parental psychological control is associated with depressive symptoms over time. Many studies use traditional cross-lagged models, which do not separate stable between-person differences from within-person changes over time. Recent advances in longitudinal modeling, especially the random-intercept cross-lagged panel model (RI-CLPM), allow researchers to separate these two levels. This provides a clearer way to test how variables change within individuals over time. Therefore, the present study uses a three-wave RI-CLPM to examine the longitudinal relationship between parental psychological control and adolescent depressive symptoms, and to test whether the association is unidirectional or reciprocal at the within-person level."
+    },
+    {
+      "type": "heading",
+      "text": "Core Self-Evaluations as a Mediator"
+    },
+    {
+      "type": "paragraph",
+      "text": "Core self-evaluations (CSE) refer to individuals’ fundamental evaluations of their own worth, competence, and ability to control life outcomes. CSE is a broad construct that reflects self-esteem, generalized self-efficacy, locus of control, and emotional stability. Although CSE is often viewed as relatively stable, it is not fixed. During adolescence, self-views continue to develop and remain sensitive to experiences in important social contexts, especially the family. According to Looking-Glass Self Theory, individuals develop their self-concepts partly through how they perceive others to view and evaluate them, parental attitudes and behaviors may play a critical role in shaping adolescents’ core self-evaluations. Through daily interactions, parents provide feedback that influences adolescents’ beliefs about their value, competence, and ability to deal with challenges. Psychological control may be particularly harmful in this process. When parents use guilt, withdrawal of affection, or other intrusive strategies to influence their children, adolescents may feel that their thoughts and feelings are not respected. Over time, such experiences can weaken their confidence and reduce core self-evaluations."
+    },
+    {
+      "type": "paragraph",
+      "text": "At the same time, CSE has been identified as a protective factor for depression. Adolescents with positive self-evaluations are more likely to view themselves as capable and able to cope with difficulties. As a result, they may be less vulnerable to depressive symptoms. In contrast, adolescents with lower CSE often report more negative self-beliefs and higher levels of depression. Cognitive Vulnerability Theory proposes that negative beliefs and attitudes about oneself increase individuals’ vulnerability to depression. Consistent with this theoretical perspective, empirical research suggests that adolescents who view themselves as incompetent, powerless, or unworthy are more likely to interpret stressful experiences in a negative way and experience persistent emotional distress. Longitudinal studies further suggest that low self-evaluations predict later depressive symptoms. Taken together, parental psychological control may contribute to depressive symptoms through its negative impact on adolescents’ core self-evaluations. However, little is known about whether this process unfolds within individuals over time. To address this gap, the present study examined the mediating role of CSE using a three-wave RI-CLPM."
+    },
+    {
+      "type": "heading",
+      "text": "Current Study"
+    },
+    {
+      "type": "paragraph",
+      "text": "The present study used a three-wave longitudinal design to examine the associations among parental psychological control, core self-evaluations, and depressive symptoms in Chinese adolescents. It extends previous research in three ways. First, it distinguishes stable between-person differences from within-person fluctuations by using the RI-CLPM, thereby providing a clearer test of the longitudinal association between parental psychological control and depressive symptoms. Second, it examines whether core self-evaluations function as a dynamic mediator at the within-person level rather than only as a stable individual characteristic. Third, by estimating both the traditional CLPM and the RI-CLPM, the study evaluates whether conclusions regarding temporal associations and mediation differ across modeling approaches. Overall, we expected that increases in parental psychological control would predict subsequent decreases in core self-evaluations and increases in depressive symptoms, with core self-evaluations mediating this longitudinal association at within-person levels. On this basis, we proposed the following hypotheses:\n**Hypothesis 1 (Between-person**): Higher parental psychological control will be related to lower core self-evaluations and higher depressive symptoms, and lower core self-evaluations will be related to higher depressive symptoms.\n**Hypothesis 2 (Within-person**): Increases in parental psychological control will predict subsequent decreases in core self-evaluations and increases in depressive symptoms, and decreases in core self-evaluations will predict later increases in depressive symptoms.\n**Hypothesis 3 (Mediation**): The within-person association between parental psychological control and depressive symptoms will be mediated by core self-evaluations."
+    },
+    {
+      "type": "heading",
+      "text": "Material and Methods"
+    },
+    {
+      "type": "heading",
+      "text": "Participants and Procedure"
+    },
+    {
+      "type": "paragraph",
+      "text": "We recruited participants from seven middle schools in Beijing, China. Data were collected at three waves: June 2025 (T1), October 2025 (T2), and February 2026 (T3), with four-month intervals between waves. We distributed the paper-and-pencil questionnaires in classrooms during regular school hours. Before data collection, we obtained written informed consent from adolescents and their parents. Prior to questionnaire administration, adolescents reported whether they had a history of psychiatric disorders, recent psychotropic medication use, or major negative life events in the past three months. Participants meeting any criterion were excluded."
+    },
+    {
+      "type": "paragraph",
+      "text": "The age range of all the participants was from 12 to 17 years old, consistent with the age range of students enrolled in the participating Chinese middle schools. At T1, 780 students completed the survey (51.26% boys; *M*_(age) = 13.98, *SD* = 1.76). At T2, 731 students participated (50.74% boys; *M*_(age) = 14.36, *SD* = 2.08), and 647 students provided valid responses at T3 (50.32% boys; *M*_(age) = 14.75, *SD* = 1.95). Thus, 647 participants provided complete data across all three waves, corresponding to an overall attrition rate of 17.1% from T1 to T3. Attrition analyses comparing participants retained through T3 (n = 647) with those lost to follow-up (n = 133) showed no significant differences in T1 study variables or demographic characteristics (all *p_(s)* > 0.05). Attrition across waves was primarily attributable to student absence or school transfer."
+    },
+    {
+      "type": "heading",
+      "text": "Measures"
+    },
+    {
+      "type": "heading",
+      "text": "Parental Psychological Control Scale"
+    },
+    {
+      "type": "paragraph",
+      "text": "Parental Psychological Control Scale (PPCS) originally developed by Barber and later adapted into Chinese version. It includes 18 items across three dimensions: guilt induction, love withdrawal, and authority assertion. Each item was rated on a 5-point Likert scale (1 = never to 5 = always) based on how frequently the behavior occurred during the past two weeks. Higher total scores indicate greater levels of parental psychological control. In the present study, the Cronbach’s α was 0.858 at T1, 0.874 at T2, and 0.865 at T3."
+    },
+    {
+      "type": "heading",
+      "text": "Core Self-Evaluations Scale"
+    },
+    {
+      "type": "paragraph",
+      "text": "Core self-evaluations were assessed using the Core Self-Evaluations Scale (CSES) originally developed by Judge, Erez, Bono and Thoresen and later adapted into Chinese version. This scale consists of 10 items. Each item was rated on a 5-point Likert scale (1 = strongly disagree to 5 = strongly agree), based on how frequently the behavior occurred during the past two weeks. Higher total scores indicate more positive core self-evaluations. In the present study, the Cronbach’s α was 0.807 at T1, 0.813 at T2, and 0.810 at T3."
+    },
+    {
+      "type": "heading",
+      "text": "Depression Anxiety Stress Scales"
+    },
+    {
+      "type": "paragraph",
+      "text": "Depressive symptoms were assessed using the Depression Anxiety Stress Scales–21 (DASS-21). The DASS-21 contains 21 items assessing three dimensions: depression, anxiety, and stress, with 7 items per subscale. In the present study, only the depression subscale was used to measure adolescents’ depressive symptoms. Items were rated on a 4-point Likert scale (0 = did not apply to me at all to 3 = applied to me very much or most of the time), referring to symptoms experienced over the past week. The DASS-21 has demonstrated satisfactory psychometric properties in Chinese adolescent samples. Higher scores indicate greater depressive symptoms. In the present study, the Cronbach’s α was 0.888 at T1, 0.878 at T2, and 0.891 at T3."
+    },
+    {
+      "type": "heading",
+      "text": "Data Analysis"
+    },
+    {
+      "type": "paragraph",
+      "text": "Data analyses were conducted using SPSS 26.0 and Mplus 8.3. Preliminary analyses included descriptive statistics, Pearson correlations, and intraclass correlation coefficients (ICCs). These analyses were used to examine the relations among the study variables and to estimate the proportions of between-person and within-person variance. Then, longitudinal measurement invariance was tested using confirmatory factor analysis (CFA). Configural, metric, and scalar invariance were tested step by step."
+    },
+    {
+      "type": "paragraph",
+      "text": "Longitudinal associations were examined using both a cross-lagged panel model (CLPM) and a random-intercept cross-lagged panel model (RI-CLPM) estimated with the maximum likelihood estimator with robust standard errors (MLR). The CLPM included autoregressive paths and cross-lagged paths across the three waves. The RI-CLPM was estimated using observed composite scores and separated each construct into between-person and within-person components, allowing the estimation of within-person cross-lagged effects."
+    },
+    {
+      "type": "paragraph",
+      "text": "To test the time invariance of structural paths, a series of nested models were estimated. An unconstrained baseline model was first tested (M1), followed by models imposing equality constraints on autoregressive paths (M2), cross-lagged paths (M3), and both sets of structural paths simultaneously (M4), with additional equality constraints specified for within-person variances across waves. M2 and M3 were each compared with M1, whereas M4 was compared separately with M2 and M3. Model fit was evaluated using χ^(2), CFI, TLI, RMSEA, and SRMR. Given the use of MLR estimation, nested models were compared using the MLR-adjusted scaled chi-square difference test, together with changes in CFI and RMSEA. Model selection considered the statistical significance of the scaled chi-square difference test, changes in CFI and RMSEA, model parsimony, and substantive interpretability."
+    },
+    {
+      "type": "heading",
+      "text": "Results"
+    },
+    {
+      "type": "heading",
+      "text": "Descriptive Statistics and Correlations"
+    },
+    {
+      "type": "paragraph",
+      "text": "Descriptive statistics and Pearson correlations among the variables across three waves are shown in . Parental psychological control showed stability over time (*r* = 0.49–0.65), as did core self-evaluations (*r* = 0.42–0.54) and depressive symptoms (*r* = 0.41–0.46). Across all waves, parental psychological control was positively associated with depressive symptoms (*r* = 0.41–0.51) and negatively associated with core self-evaluations (*r* = −0.39 to −0.53). Core self-evaluations were consistently negatively correlated with depressive symptoms (*r* = −0.35 to −0.46).Table 1Descriptive Statistics and Correlations Among Variables Across Three WavesVariable*M**SD*SkewnessKurtosis123456781. T1 PPC53.7213.080.150.0212. T1 CSE30.067.520.160.13−0.4313. T1 DS10.473.260.09−0.100.46−0.3914. T2 PPC51.2912.31−0.180.270.65−0.430.4715. T2 CSE31.388.240.050.25−0.500.54−0.42−0.4316. T2 DS10.634.880.150.380.51−0.460.410.44−0.3517. T3 PPC52.6511.96−0.07−0.290.49−0.470.490.52−0.450.4318. T3 CSE31.677.950.150.17−0.390.42−0.44−0.530.49−0.37−0.4219. T3 DS11.523.740.020.050.41−0.360.460.51−0.480.420.41−0.46**Notes**: All correlation coefficients were significant at *p* < 0.01.**Abbreviations**: PPC, Parental Psychological Control; CSE, Core Self-Evaluations; DS, Depressive Symptoms."
+    },
+    {
+      "type": "paragraph",
+      "text": "School-level ICCs were calculated for the key study variables, and sensitivity analyses accounting for school-level clustering were conducted to examine the robustness of the primary findings. School-level ICCs were 0.018, 0.023, and 0.015 for parental psychological control; 0.047, 0.032, and 0.028 for core self-evaluations; and 0.024, 0.035, and 0.019 for depressive symptoms across T1, T2, and T3, respectively, indicating relatively limited between-school clustering."
+    },
+    {
+      "type": "heading",
+      "text": "Longitudinal Measurement Invariance"
+    },
+    {
+      "type": "paragraph",
+      "text": "Longitudinal measurement invariance was tested at the item level across the three waves. Specifically, all items of the study constructs measured at T1, T2, and T3 were simultaneously modeled in a series of longitudinal confirmatory factor analyses. Configural, metric, and scalar invariance models were estimated sequentially. As shown in , all three models demonstrated acceptable fit, and changes in fit across the nested models were minimal. These findings support the longitudinal comparability of the study constructs and provided a basis for subsequent longitudinal analyses using composite scores.Table 2Testing the Measurement Invariance of ModelModelχ^(2)*df*RMSEAΔRMSEACFIΔCFITLISRMRΔSRMRConfigural4862.1524120.039—0.948—0.9440.051—Metric4968.3324740.0390.0000.946−0.0020.9430.053−0.001Scalar5110.5625360.0400.0010.942−0.0040.9400.056−0.003"
+    },
+    {
+      "type": "heading",
+      "text": "Results of CLPM Analysis"
+    },
+    {
+      "type": "paragraph",
+      "text": "We used CLPM to examine the longitudinal associations between parental psychological control, core self-evaluations, and depressive symptoms. The Results of CLPM Analysis was shown in . M4 was selected as the final model because it was the most parsimonious model, and the MLR-adjusted scaled chi-square difference tests, together with changes in CFI and RMSEA, provided overall support for imposing equality constraints on the structural paths.Table 3Model Comparison and Fit for the CLPM and RI-CLPMModelχ2(*df*)CFISRMRRMSEAComparisonScaled Δχ^(2)ΔCFIΔRMSEACLPMM198.558 (9)0.9550.0360.124 [0.103, 0.147]M2108.994 (12)0.9520.0360.112 [0.093, 0.131]M2 vs M111.542−0.003−0.012M3105.667 (15)0.9550.0380.097 [0.080, 0.114]M3 vs M17.0320.000−0.027M4114.590 (18)0.9520.0390.091 [0.076, 0.106]M4 vs M24.6630.000−0.021M4 vs M39.443−0.003−0.006RI-CLPMM10.620 (2)1.0000.0050.021 [0.014, 0.038]M215.608 (6)0.9960.0140.050 [0.037, 0.063]M2 vs M114.768−0.0040.029M32.587 (8)1.0000.0100.018 [0.010, 0.026]M3 vs M11.9650.000−0.003M417.173 (11)0.9970.0150.029 [0.014, 0.044]M4 vs M22.0340.001−0.021M4 vs M313.810−0.0030.011**Notes**: M1 = fully unconstrained model; M2 = model constraining autoregressive paths to be equal across time; M3 = model constraining cross-lagged paths to be equal across time; M4 = model constraining both autoregressive and cross-lagged paths to be equal across time. χ^(2)(df) = chi-square and degrees of freedom; CFI = comparative fit index; SRMR = standardized root mean square residual; RMSEA = root mean square error of approximation (90% CI in brackets); ΔCFI = change in CFI; ΔRMSEA = change in RMSEA."
+    },
+    {
+      "type": "paragraph",
+      "text": "As shown in the , all variables showed significant autoregressive effects across 3 waves. For the cross-lagged paths, we found bidirectional associations between variables: (1) bidirectional negative associations between parental psychological control and core self-evaluations (*B*= −0.314 to −0.186, all *p* < 0.001); (2) bidirectional negative associations between core self-evaluations and depressive symptoms (*B*= −0.278 to −0.129, all *p* < 0.001); (3) bidirectional positive association between parental psychological control and depressive symptoms (*B*= 0.194 to 0.311, all *p* < 0.001). The results also suggested an indirect path from parental psychological control to later depressive symptoms through core self-evaluations (indirect effect = 0.087, *p* < 0.001, 95% CI [0.067, 0.108]).\nFigure 1Cross-Lagged Panel Model for Parental Psychological Control, Core Self-Evaluations, and Depressive Symptoms.Three vertical time columns labeled T1 at left, T2 at center and T3 at right each contain three stacked rectangles. In each column, the top rectangle reads Parental Psychological Control, the middle rectangle reads Core Self Evaluations and the bottom rectangle reads Depressive Symptoms. In the T1 column, a curved single headed arrow runs downward from Parental Psychological Control to Core Self Evaluations and is labeled 0.429*** and another curved single headed arrow runs downward from Core Self Evaluations to Depressive Symptoms and is labeled −0.392***. Along the far left side, a large curved single headed arrow runs upward from Depressive Symptoms to Parental Psychological Control and is labeled 0.456***. Between T1 and T2, three horizontal autoregressive arrows run from each T1 rectangle to the same variable in T2, with labels 0.420*** from Parental Psychological Control to Parental Psychological Control, 0.336*** from Core Self Evaluations to Core Self Evaluations and 0.173*** from Depressive Symptoms to Depressive Symptoms. Also between T1 and T2, diagonal cross lagged arrows connect different variables: from Parental Psychological Control at T1 to Core Self Evaluations at T2 labeled −0.314***, from Core Self Evaluations at T1 to Parental Psychological Control at T2 labeled −0.186***, from Parental Psychological Control at T1 to Depressive Symptoms at T2 labeled 0.311***, from Depressive Symptoms at T1 to Parental Psychological Control at T2 labeled 0.194**, from Core Self Evaluations at T1 to Depressive Symptoms at T2 labeled −0.278*** and from Depressive Symptoms at T1 to Core Self Evaluations at T2 labeled −0.129***. In the T2 column, a curved single headed arrow runs downward from Parental Psychological Control to Core Self Evaluations and is labeled 0.313***, a curved single headed arrow runs downward from Core Self Evaluations to Depressive Symptoms and is labeled −0.251 *** and a curved single headed arrow runs upward from Depressive Symptoms to Parental Psychological Control and is labeled 0.305**. Between T2 and T3, three horizontal autoregressive arrows run from each T2 rectangle to the same variable in T3, with labels 0.420*** from Parental Psychological Control to Parental Psychological Control, 0.336*** from Core Self Evaluations to Core Self Evaluations and 0.173*** from Depressive Symptoms to Depressive Symptoms. Also between T2 and T3, diagonal cross lagged arrows connect different variables: from Parental Psychological Control at T2 to Core Self Evaluations at T3 labeled −0.314***, from Core Self Evaluations at T2 to Parental Psychological Control at T3 labeled −0.186***, from Parental Psychological Control at T2 to Depressive Symptoms at T3 labeled 0.311***, from Depressive Symptoms at T2 to Parental Psychological Control at T3 labeled 0.194**, from Core Self Evaluations at T2 to Depressive Symptoms at T3 labeled −0.278*** and from Depressive Symptoms at T2 to Core Self Evaluations at T3 labeled −0.129***. In the T3 column, a curved single headed arrow runs downward from Parental Psychological Control to Core Self Evaluations and is labeled 0.346*** and a curved single headed arrow runs downward from Core Self Evaluations to Depressive Symptoms and is labeled− 0.139***. Along the far right side, a large curved single headed arrow runs upward from Depressive Symptoms to Parental Psychological Control and is labeled 0.371 asterisk asterisk asterisk.A diagram showing a three wave cross lagged panel model linking three variables at T1, T2 and T3.**Notes**: Unstandardized coefficients (B) are presented. The identical coefficients across the two lags result from the equality constraints imposed in M4, in which the corresponding autoregressive and cross-lagged paths were constrained to be equal across waves. ***p* < 0.01; ****p* < 0.001."
+    },
+    {
+      "type": "heading",
+      "text": "Results of RI-CLPM Analysis"
+    },
+    {
+      "type": "paragraph",
+      "text": "Then we used RI-CLPM to disentangle between-person effects from within-person effects in the longitudinal associations among parental psychological control, core self-evaluations, and depressive symptoms. The RI-CLPMs showed good fit overall (See ). M4 was selected as the final model based on the combined consideration of the MLR-adjusted scaled chi-square difference tests, changes in CFI and RMSEA, model parsimony, and substantive interpretability. The RI-CLPM indicated substantial within-person variability, with 64.3%, 59.8%, and 52.4% of the variance in parental psychological control, core self-evaluations, and depressive symptoms, respectively, occurring within persons. The random-intercept variances were significant for all three constructs (variances = 0.312–0.461, *p_(s)* ≤ 0.002)."
+    },
+    {
+      "type": "paragraph",
+      "text": "As shown in , at the between-person level, the random intercept of parental psychological control was negatively associated with the random intercept of core self-evaluations (*B* = −0.372, *p* < 0.001) and positively associated with the random intercept of depressive symptoms (*B*= 0.371, *p* < 0.001). The random intercept of core self-evaluations was negatively associated with the random intercept of depressive symptoms (*B* = −0. 392, *p* < 0.001). These between-person associations were correlational and were not specified as a directional mediation model. At the within-person level, parental psychological control (*B*= 0.334, *p* < 0.001) and core self-evaluations (*B*= 0.221, *p* = 0.005) showed significant autoregressive effects, whereas the autoregressive effect of depressive symptoms was not significant (*B*= −0.066, *p* = 0.195). For the cross-lagged paths, higher parental psychological control predicted lower later core self-evaluations (*B* = −0.293, *p* < 0.001) and higher later depressive symptoms (*B* = 0.249, *p* < 0.001), and higher core self-evaluations predicted lower later depressive symptoms (*B* = −0.183, *p* = 0.001). The reverse cross-lagged paths were not significant, indicating that within-person relations among three variables were unidirectional. The indirect effect from parental psychological control to later depressive symptoms through core self-evaluations was significant (indirect effect = 0.054, *p* = 0.017, 95% CI [0.010, 0.098]).\nFigure 2Random-Intercept Cross-Lagged Panel Model for Parental Psychological Control, Core Self-Evaluations, and Depressive Symptoms.At left under the heading, Between-Person Level, three ovals are stacked vertically with curved double headed arrows connecting each pair. The top oval reads, Parental Psychological Control and a curved double headed arrow runs down to the middle oval, Core Self-Evaluations, labeled −0.372***. Another curved double headed arrow runs from the top oval down to the bottom oval, Depressive Symptoms, labeled 0.371 ***. A third curved double headed arrow runs between the middle oval and the bottom oval, labeled −0.392***. A vertical line separates this left section from the right section. At right under the heading, Within-Person Level, three time columns are labeled T1, T2 and T3 across the top. In each time column, three ovals are stacked vertically in the same order: Parental Psychological Control at top, Core Self-Evaluations in the middle and Depressive Symptoms at bottom. Solid horizontal arrows connect each variable from one time to the next: from T1 Parental Psychological Control to T2 Parental Psychological Control labeled 0.334*** and from T2 Parental Psychological Control to T3 Parental Psychological Control labeled 0.334***; from T1 Core Self-Evaluations to T2 Core Self-Evaluations labeled 0.221** and from T2 Core Self-Evaluations to T3 Core Self-Evaluations labeled 0.221**; from T1 Depressive Symptoms to T2 Depressive Symptoms labeled −0.066 and from T2 Depressive Symptoms to T3 Depressive Symptoms labeled −0.066. Solid diagonal arrows run forward one time step for cross-lagged paths: from T1 Parental Psychological Control down to T2 Core Self-Evaluations labeled −0.293*** and from T2 Parental Psychological Control down to T3 Core Self-Evaluations labeled −0.293***; from T1 Parental Psychological Control down to T2 Depressive Symptoms labeled 0.249*** and from T2 Parental Psychological Control down to T3 Depressive Symptoms labeled 0.249***; from T1 Core Self-Evaluations down to T2 Depressive Symptoms labeled −0.183** and from T2 Core Self-Evaluations down to T3 Depressive Symptoms labeled −0.183**. Dashed diagonal arrows show additional cross-lagged paths with labels placed near the dashed lines: from T1 Core Self-Evaluations up to T2 Parental Psychological Control labeled −0.024 and from T2 Core Self-Evaluations up to T3 Parental Psychological Control labeled −0.024; from T1 Depressive Symptoms up to T2 Parental Psychological Control labeled −0.079 and from T2 Depressive Symptoms up to T3 Parental Psychological Control labeled −0.079; from T1 Depressive Symptoms up to T2 Core Self-Evaluations labeled 0.019 and from T2 Depressive Symptoms up to T3 Core Self-Evaluations labeled 0.019.A diagram showing a random-intercept cross-lagged panel model with between-person and within-person paths.**Notes**: Unstandardized coefficients (B) are presented. The identical coefficients across the two lags result from the equality constraints imposed in M4, in which the corresponding autoregressive and cross-lagged paths were constrained to be equal across waves. Dotted lines represent nonsignificant paths; solid lines represent significant paths. ***p* < 0.01; ****p* < 0.001."
+    },
+    {
+      "type": "heading",
+      "text": "Discussion"
+    },
+    {
+      "type": "paragraph",
+      "text": "The present study examined the longitudinal associations among parental psychological control, core self-evaluations, and depressive symptoms in Chinese adolescents using a three-wave RI-CLPM. First, at the between-person level, higher parental psychological control was associated with lower core self-evaluations and higher depressive symptoms, whereas higher core self-evaluations were associated with lower depressive symptoms. Second, at the within-person level, increases in parental psychological control predicted subsequent decreases in core self-evaluations and increases in depressive symptoms, while decreases in core self-evaluations predicted later increases in depressive symptoms. Third, core self-evaluations significantly mediated the association between parental psychological control and depressive symptoms. Together, these findings suggest that interventions targeting both parenting practices and adolescents’ core self-evaluations may help reduce the risk of depressive symptoms."
+    },
+    {
+      "type": "heading",
+      "text": "Longitudinal Associations Between Parental Psychological Control and Depressive Symptoms"
+    },
+    {
+      "type": "paragraph",
+      "text": "The present findings suggest a longitudinal association between parental psychological control and adolescent depressive symptoms in both the CLPM and RI-CLPM. At the between-person level, adolescents exposed to higher overall levels of psychological control tended to report more depressive symptoms. This pattern points to relatively stable differences in family relational environments that may contribute to adolescents’ emotional vulnerability over time."
+    },
+    {
+      "type": "paragraph",
+      "text": "More importantly, the within-person results showed that increases in parental psychological control predicted subsequent increases in depressive symptoms. This pattern can be interpreted within an affective reactivity framework, which suggests that adolescents’ emotional states are dynamically shaped by fluctuations in close interpersonal environments through changes in emotional sensitivity and regulatory demands. This finding suggests that depressive symptoms of adolescents are not only associated with stable parenting environments, but are also sensitive to changes over time in the emotional demands embedded in parent-child interactions. When parental psychological control increases relative to an adolescent’s typical experience, it may function as an interpersonal stressor that heightens emotional strain and reduces affective recovery capacity, thereby contributing to subsequent increases in depressive symptoms over time. Furthermore, controlling behaviors such as intrusion, pressure, or behavioral monitoring may require adolescents to continuously adjust their emotional responses in order to maintain relational stability. This sustained regulatory effort can deplete emotional resources and increase negative affectivity, which in turn elevates depressive symptoms over time. repeated exposure to such emotionally demanding interactions may accumulate into a generalized pattern of heightened affective vulnerability during adolescence."
+    },
+    {
+      "type": "heading",
+      "text": "The Mediating Role of Core Self-Evaluations"
+    },
+    {
+      "type": "paragraph",
+      "text": "Core self-evaluations significantly mediated the longitudinal association between parental psychological control and adolescent depressive symptoms. In families characterized by higher psychological control, adolescents are repeatedly exposed to relational experiences that emphasize evaluation, conditional approval, and behavioral regulation. Such repeated interpersonal experiences are gradually integrated into their broader self-evaluative system, shaping their general sense of worth, control, and competence. From this perspective, core self-evaluations are progressively formed through accumulated interpersonal feedback and continues to be updated. Repeated exposure to controlling parenting may therefore contribute to a more negative self-evaluative baseline, which in turn increases vulnerability to depressive symptoms by shaping how adolescents respond to daily stressors and emotional challenges. From this perspective, core self-evaluations operate as a proximal self-system mechanism that organizes how adolescents respond to subsequent challenges. This interpretation is consistent with longitudinal evidence showing that adverse parenting experiences are associated with declines in global self-evaluations, which subsequently predict higher levels of internalizing symptoms."
+    },
+    {
+      "type": "paragraph",
+      "text": "The role of core self-evaluations may be particularly relevant in the Chinese cultural context. Chinese families often emphasize interdependence, family obligations, and relational harmony, making parental feedback a highly salient source of self-relevant information. Psychological control is frequently expressed through relationally oriented strategies such as guilt induction and conditional approval. Consequently, adolescents may be more likely to internalize these parental messages into broader evaluations of their own worth and competence, making core self-evaluations an important pathway linking parental psychological control to depressive symptoms. More broadly, cultural context may shape how parental psychological control is experienced and interpreted. In Chinese collectivistic contexts, psychological control may be experienced not only as a restriction of personal autonomy but also as a signal that one’s worth and competence are contingent on fulfilling family expectations. In contrast, in more individualistic contexts, where personal autonomy and self-expression are more strongly emphasized, psychological control may be experienced primarily as an intrusion into adolescents’ independence and personal agency. Thus, although psychological control may undermine adolescent adjustment across cultural contexts, the psychological meaning and pathways through which it affects adolescents may differ, with relational evaluation and fulfillment of family expectations being particularly salient in collectivistic contexts, whereas autonomy and personal agency may be more salient in individualistic contexts."
+    },
+    {
+      "type": "heading",
+      "text": "Comparison Between CLPM and RI-CLPM"
+    },
+    {
+      "type": "paragraph",
+      "text": "The CLPM results were considered primarily as a comparative analysis alongside the RI-CLPM. Consistent with previous methodological research,, the CLPM identified a larger number of significant cross-lagged associations than the RI-CLPM. This pattern suggests that some cross-lagged associations identified by the traditional CLPM may reflect stable differences between adolescents rather than within-person developmental processes. Without separating these stable differences from within-person fluctuations, cross-lagged effects may overestimate the extent to which changes in one variable predict later changes in another. Therefore, the RI-CLPM findings provide the primary basis for interpreting the within-person longitudinal dynamics in the present study."
+    },
+    {
+      "type": "paragraph",
+      "text": "The nonsignificant reverse paths provide additional information about the temporal pattern of the observed associations. First, increases in depressive symptoms did not predict subsequent increases in parental psychological control. One possible explanation is that parental psychological control reflects a relatively stable parenting tendency that may be less responsive to changes over time in adolescents’ depressive symptoms. However, because all variables were based on adolescent self-reports, depressive symptoms may influence perceptions of parental psychological control. Thus, the nonsignificant reverse path does not fully rule out mood-related differences in these perceptions. Depressive symptoms are often characterized by withdrawal and internal distress, which may be less visible to parents than externalizing behaviors. Similarly, core self-evaluations did not predict later parental psychological control, suggesting that adolescents’ self-evaluations may be more strongly shaped by parenting experiences than capable of altering parenting behaviors. Finally, depressive symptoms did not predict subsequent changes in core self-evaluations, which may be less sensitive to changes in emotional states over the study period. Taken together, these findings indicate that no evidence for the proposed reverse paths was found within the present study period. RI-CLPM provides a more refined picture of the temporal ordering among parental psychological control, core self-evaluations, and depressive symptoms at the within-person level."
+    },
+    {
+      "type": "heading",
+      "text": "Theoretical and Practical Implications"
+    },
+    {
+      "type": "paragraph",
+      "text": "This study has several theoretical implications. It extends previous research by showing that parental psychological control predicts changes in adolescents’ depressive symptoms at the within-person level, highlighting its role as an ongoing developmental risk factor. Then, the findings identify core self-evaluations as an important mechanism linking parenting experiences to adolescent depression, emphasizing the role of self-system processes in adolescent mental health."
+    },
+    {
+      "type": "paragraph",
+      "text": "The findings also have practical implications. First, parent-focused interventions should aim to reduce psychologically controlling practices such as guilt induction and love withdrawal while promoting more supportive parent–child communication. Second, interventions targeting core self-evaluations may help reduce the negative impact of parental psychological control. Schools and mental health professionals could help adolescents develop more positive beliefs about their competence, self-worth, and personal control. Finally, early screening and intervention for depressive symptoms remain important. Particular attention should be given to adolescents who report high levels of parental psychological control and negative self-evaluations, as they may be at greater risk for later emotional difficulties."
+    },
+    {
+      "type": "heading",
+      "text": "Limitation and Future Directions"
+    },
+    {
+      "type": "paragraph",
+      "text": "First, although the three-wave design with four-month intervals allowed us to examine longitudinal associations, the measurement occasions (June, October, and February) may introduce seasonal or calendar-related variation that could partly account for observed within-person changes. Future studies could adopt more intensive or longer-term longitudinal designs to better capture the timing of changes. Second, all variables were assessed using self-reports. Future research could incorporate multiple informants, such as parents and teachers, as well as observational measures. Third, the sample was drawn from adolescents in Beijing, China. Therefore, caution is needed when generalizing the findings to other regions or cultural contexts. Replication in more diverse samples would strengthen the generalizability of the results. Fourth, the different reference windows of the measures and the four-month intervals between waves limit our ability to determine whether the observed longitudinal associations operate over shorter daily or weekly timescales. Fifth, the structural models were estimated using observed composite scores, which did not explicitly account for measurement error. Future research should use a multi-indicator latent RI-CLPM to account for measurement error and examine the robustness of the present findings. Sixth, the potential influence of unadjusted demographic characteristics cannot be completely ruled out, and future research should consider incorporating theoretically relevant covariates to further examine the robustness of these findings. Finally, measurement invariance across relevant subgroups was not examined, and future multi-group studies should establish group-specific measurement invariance before comparing longitudinal associations across groups."
+    },
+    {
+      "type": "heading",
+      "text": "Conclusion"
+    },
+    {
+      "type": "paragraph",
+      "text": "The present study employed CLPM and RI-CLPM to examine the longitudinal associations among parental psychological control, core self-evaluations (CSE), and depressive symptoms in Chinese adolescents. The CLPM revealed reciprocal associations among these variables, whereas the RI-CLPM identified more refined within-person dynamics: increases in parental psychological control predicted subsequent decreases in CSE and increases in depressive symptoms, and decreases in CSE predicted later increases in depressive symptoms. At the within-person level, CSE mediated the association between parental psychological control and depressive symptoms. These findings highlight the importance of reducing psychologically controlling parenting and promoting autonomy-supportive parenting and positive self-evaluations in relation to lower levels of adolescent depressive symptoms."
+    }
+  ]
+}
