@@ -1,0 +1,193 @@
+{
+  "id": "PMC13852522",
+  "title": "The Association of Longitudinal Trajectories of Blood Parameters With the Risk of Venous Thromboembolism in Ambulatory Patients With Lung Cancer",
+  "journal": "Clinical and Applied Thrombosis/Hemostasis",
+  "fetch_date": "2026-12-12",
+  "publish_date": "2026-12-03",
+  "authors": [
+    "Ann-Rong Yan",
+    "Desmond Yip",
+    "Gregory M. Peterson",
+    "Nasser Bagheri",
+    "Mark Naunton",
+    "Phillip Newman",
+    "Reza Mortazavi"
+  ],
+  "license": "This article is distributed under the terms of the Creative Commons Attribution 4.0 License (https://creativecommons.org/licenses/by/4.0/) which permits any use, reproduction and distribution of the work without further permission provided the original work is attributed as specified on the SAGE and Open Access pages (https://us.sagepub.com/en-us/nam/open-access-at-sage).",
+  "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13852522/",
+  "abstract": "Some laboratory tests (parameters) are known risk factors for cancer-associated venous thromboembolism (VTE), but there is limited research on longitudinal parameter changes and their association with VTE. This study aimed to explore longitudinal trajectories of key parameters and their associations with VTE in ambulatory patients with lung cancer. Longitudinal data for routine haematological and biochemical tests in patients with newly diagnosed lung cancer were collected retrospectively over the initial 9-month period. Joint models of longitudinal data and cause-specific competing risks with adjustment for covariates were used to assess the association of parameter trajectories with the occurrence of VTE within 12 months after the diagnosis of lung cancer. Five hundred and thirty-nine patients were included, of whom 64 (11.9%) developed VTE during up to 12 months of follow-up. The joint modelling showed the longitudinal decline in per g/L albumin levels had a significant association with VTE occurrence (cause-specific hazard ratio, csHR 1.16; 95% CI 1.08, 1.25) with adjustment for receiving lung resection treatment. The longitudinal trajectory of declining albumin levels was associated with the risk of VTE in patients with lung cancer. Personalised prediction of VTE risk in this group of patients could be made based on individual trajectory of albumin levels. Further investigation and validation with prospective studies are needed.",
+  "content": [
+    {
+      "type": "heading",
+      "text": "Introduction"
+    },
+    {
+      "type": "paragraph",
+      "text": "Patients with cancer have an approximately 5-fold higher risk of developing venous thromboembolism (VTE) than the general population. Having thromboembolism is associated with a shorter life expectancy, and it is the most common cause of death in cancer patients after the cancer itself. Furthermore, cancer patients receiving VTE treatment, such as long-term anticoagulation, may experience substantial effects on their quality of life, suffering frequent and moderate-to-severe distress. Lung cancer is one of the cancer types that have a higher risk of VTE, and the pooled incidence of VTE within one year after the diagnosis of lung cancer is 11%. Noticeably, the risk of developing pulmonary embolism (PE), a life-threatening condition, was more than double that of developing deep vein thrombosis (DVT) in patients with advanced lung cancer, highlighting the need for VTE prevention in this population. Thromboprophylaxis is suggested for hospitalised patients with lung cancer and those undergoing surgery; however, the primary prevention of VTE in ambulatory patients with lung cancer remains debatable due to the associated bleeding risk. Therefore, the matter of whether “to use anticoagulant medications or not” can be a difficult decision for clinicians. Currently, routine thromboprophylaxis for VTE in ambulatory cancer patients is only considered for those patients with a high risk of VTE stratified by a valid risk score, such as the Khorana score."
+    },
+    {
+      "type": "paragraph",
+      "text": "As dynamic risk models are underexplored, many existing VTE risk scores, such as the Khorana score and the CONKO score,^(,) are static models which use baseline blood test results collected before starting the anticancer treatment. These VTE risk scores each showed a decline in their discriminatory capability during follow-up in people with cancer. Similarly, in our previous study of the existing VTE risk models, the Khorana and CONKO scores were validated in outpatients following a diagnosis of lung cancer, but a declining trend in the models’ accuracy was observed over time. Both the Khorana and CONKO scores consist of three routine blood parameters (haemoglobin, white blood cell count (WBC), and platelet count) measured prior to anticancer treatment, with the dynamic nature of these parameters’ levels not being considered. In contrast, another VTE risk model included the baseline D-dimer value and a dynamic D-dimer value, i.e., an elevated D-dimer within one month after the initiation of chemotherapy. The model showed a sensitivity of 70% and a specificity of 61% for predicting VTE. Besides haematological parameters, some biochemical parameters, such as baseline albumin level, have shown an association with VTE in patients with lung cancer, but the predictive value of longitudinal albumin levels has not been investigated."
+    },
+    {
+      "type": "paragraph",
+      "text": "Given the limited research into the dynamic nature of routinely tested blood parameters and their association with VTE, the objectives of this study were to investigate how the haematological and biochemical parameters change over time in patients with lung cancer and whether the longitudinal trajectories of the haematological and/or biochemical parameters of interest can be used to predict the occurrence of VTE within 12 months of cancer diagnosis."
+    },
+    {
+      "type": "heading",
+      "text": "Material and methods"
+    },
+    {
+      "type": "heading",
+      "text": "Study participants"
+    },
+    {
+      "type": "paragraph",
+      "text": "This longitudinal study was conducted retrospectively utilising the electronic medical databases at a cancer treatment centre for outpatient in Australia. Consecutive adults (≥18 years of age) who were diagnosed with a primary lung cancer (confirmed by histopathological results) and registered as outpatients between 1 January 2012 and 11 November 2022 were screened for eligibility. Patients were excluded if they: 1) had secondary lung cancer; 2) did not have the date of lung cancer diagnosis documented; 3) had VTE at diagnosis or within 3 months prior to the cancer diagnosis; 4) did not have laboratory test results in their records for the first three months following the cancer diagnosis; or 5) did not have repeated measurements for the parameters of interest over the initial 9-month tracking window during the study follow-up period."
+    },
+    {
+      "type": "heading",
+      "text": "Parameter measurements"
+    },
+    {
+      "type": "paragraph",
+      "text": "Parameters of interest were a set of routine haematological and biochemical tests including haemoglobin, WBC, platelet count, red cell distribution width (RDW), neutrophil count, lymphocyte count, monocyte count, bilirubin, alanine aminotransferase (ALT), alkaline phosphatase (ALP), gamma-glutamyl transferase (GGT), albumin, and corrected total calcium (Ca). Data were collected over the initial 9-month tracking period, with a maximum of three measurements targeted at baseline, 3 months, and 6 months from the diagnosis of lung cancer. Due to the retrospective nature of the study, the laboratory records closest to these target windows (up to 9 months) were extracted. To account for the unevenly spaced and unbalanced longitudinal data, the exact number of days between diagnosis and measurement were calculated and used as a continuous variable in the linear mixed models."
+    },
+    {
+      "type": "heading",
+      "text": "Outcomes"
+    },
+    {
+      "type": "paragraph",
+      "text": "The primary outcome was a VTE diagnosis (symptomatic or incidental) within 12 months from the diagnosis of primary lung cancer. VTE events were confirmed with the medical imaging reports for Doppler ultrasounds, computed tomography (CT), pulmonary angiograms, or CT of the thorax conducted for staging or re-staging purposes. The secondary outcome was death within 12 months from the diagnosis of lung cancer. The included participants were followed up from the diagnosis of primary lung cancer until reaching one of the following endpoints: first VTE occurrence, end of the 12-month follow-up, loss to follow-up (last date of contact was before the end of 12 months), or death. The time at risk of VTE was calculated from the date of diagnosis of lung cancer until the endpoint was reached."
+    },
+    {
+      "type": "heading",
+      "text": "Demographic and clinical characteristics"
+    },
+    {
+      "type": "paragraph",
+      "text": "The deidentified demographic and clinical data which were extracted from the local electronic medical databases included age at diagnosis of lung cancer, date of cancer diagnosis, sex, subtype of lung cancer, stage, metastatic status, ever-smoking status, Eastern Cooperative Oncology Group Performance Status (ECOG PS), hospitalisation at a public tertiary teaching hospital in Australia for any medical condition within 3 months prior to the diagnosis of lung cancer, body mass index (BMI), other medical conditions, history of VTE, medications, all anticancer treatment (lung resection, chemotherapy, radiotherapy or immunotherapy), use of a central venous catheter, and total length of hospitalisation for lung resection treatment during the follow-up period."
+    },
+    {
+      "type": "heading",
+      "text": "Statistical analysis"
+    },
+    {
+      "type": "paragraph",
+      "text": "The demographic variables and other baseline characteristics of participants were compared between those who had a VTE and those without VTE. The mean and standard deviations were used to summarise normally distributed continuous variables, while medians and interquartile ranges were used for non-normally distributed continuous data. To compare the groups, Chi-square tests, two-sample t-tests, and Mann–Whitney U tests were used, as appropriate. The parameter trajectories over the period from baseline up to 12 months since the diagnosis of lung cancer were explored with linear mixed models using the R nlme package, and the effects of anti-cancer treatments, such as lung resection treatment, chemotherapy and receiving immune checkpoint inhibitors (ICIs), on the parameters of interest were estimated. The assumptions of the longitudinal submodel were adequate specification of the longitudinal parameter trajectory assessed using residual-versus-fitted plots, fixed effect for time assessed using residual-versus-time plots, normal distribution of residuals and normal distribution of random effects both assessed using normal Q–Q plots. No substantial departures from normality or homoscedasticity were observed. In survival analysis, patients who died before developing VTE and living patients without VTE within 12 months or at lost to follow-up were censored observations, which were included in the analysis of time at risk of VTE. Cox regression for VTE was performed to identify the risk-associated covariates. The proportional hazards assumption for the Cox survival submodel was evaluated using Schoenfeld residuals, and the global test showed no evidence of violation of this assumption. Covariates associated with VTE at a significant level with a p-value of 0.20 or less in univariable regression were selected for multivariable regression modelling, and then the parsimonious model was selected by backwards stepwise according to the model significance and efficiency. Joint models of cause-specific hazards submodels and linear mixed submodels were used to examine the association of longitudinal parameter trajectories with VTE occurrence, which were adjusted for VTE-associated covariates. Univariable joint models were performed for each of the parameters with the R JM package, and multivariable joint modelling was conducted with the R JMbayes2 package. Sensitivity analyses were also performed in fully adjusted covariate models. All the laboratory parameters were used as continuous variables. All statistical analyses were performed using RStudio. All tests were two-sided using a 5% significance level and corresponding 95% confidence intervals (CI)."
+    },
+    {
+      "type": "heading",
+      "text": "Results"
+    },
+    {
+      "type": "heading",
+      "text": "Population and baseline characteristics"
+    },
+    {
+      "type": "paragraph",
+      "text": "After screening 842 eligible individuals, 539 participants were included in the longitudinal study (). Forty-four patients who developed VTE were excluded because they did not have at least two measurements for any of the parameters of interest before VTE occurrence to estimate the individual trajectory, of which 39 VTE events occurred within 3 months, and 5 VTE events occurred at 3-6 months after lung cancer diagnosis. In the final analysis, sixty-four patients (11.9%) had VTE events during a mean follow-up of 285 days (95% CI 276, 293); 15 participants had deep vein thrombosis (DVT), 41 developed pulmonary embolism (PE), 5 were diagnosed with both DVT and PE, and 3 had other types of VTE, including jugular vein thrombosis (n = 1), superior mesenteric vein thrombosis (n = 1), and superior vena cava obstruction (n = 1). One hundred forty-nine participants died during follow-up as competing events (without having had a VTE) and, in total, 179 (33% of 540) people died within 12 months since the diagnosis of lung cancer.Figure 1.Participant selection and outcomes at 12 months after the diagnosis of lung cancer."
+    },
+    {
+      "type": "paragraph",
+      "text": "The characteristics of people who developed a VTE were compared to those without VTE, and the results were summarised in . Compared to patients who did not develop VTE, those who had a VTE within 12 months were more frequently diagnosed with non-small cell lung cancer (NSCLC) (*p* = 0.05), received chemotherapy with gemcitabine (*p* = 0.05) but not etoposide (*p* = 0.03), or received proton-pump inhibitors (*p* = 0.03). People with lung cancer who underwent lung resection were less likely to develop VTE during the first year after the diagnosis of lung cancer than those who did not have lung surgery (*p* = 0.01).Table 1.Baseline characteristics of the study populationVariablesMissing n (%)All (n = 539)VTE (n = 64)No VTE (n = 475)*p* ValueAge in years, median (p25, p75)0 (0)67 (58, 73)67 (59, 73)67 (58, 73)0.77Male, n (%)0 (0)295 (55)36 (56)259 (55)0.80Ever smoker, n (%)2 (0.4)438 (82)55 (87)383 (81)0.21BMI in kg/m^(2), median (p25, p75)14 (2.6)26 (22.30)27 (21, 30)26 (22, 30)0.81ECOG PS, median (p25, p75)186 (35)1 (0, 1)1 (0, 1)1 (0, 1)0.49Obesity, n (%)14 (2.6)137 (26)17 (27)120 (26)0.80Hypertension, n (%)0 (0)244 (45)26 (41)218 (46)0.43Dyslipidaemia, n (%)0 (0)175 (32)22 (34)153 (32)0.73Diabetes, n (%)0 (0)87 (16)9 (14)78 (16)0.63Coronary artery disease, n (%)0 (0)82 (15)6 (9)76 (16)0.17Ischaemic stroke, n (%)0 (0)35 (6)3 (5)32 (7)0.53Atrial fibrillation, n (%)0 (0)63 (12)6 (9)57 (12)0.54COPD, n (%)0 (0)175 (32)20 (31)155 (33)0.83History of VTE, n (%)0 (0)20 (4)2 (3)18 (4)0.79Anticoagulants, n (%)0 (0)72 (13)5 (8)67 (14)0.17Antiplatelets, n (%)0 (0)118 (22)12 (19)106 (22)0.52Corticosteroids, n (%)0 (0)253 (47)34 (53)219 (46)0.29Antipsychotics, n (%)0 (0)158 (29)17 (27)141 (30)0.61Statins, n (%)0 (0)177 (33)22 (34)155 (33)0.78PPI, n (%)0 (0)211 (39)33 (52)178 (37)0.03NSCLC, n (%)1 (0.2)428 (80)57 (89)371 (78)0.04Advanced stage, n (%)118 (22)366 (87)48 (91)318 (86)0.40Metastasis, n (%)82 (15)393 (86)51 (88)342 (86)0.65Chemotherapy, n (%)0 (0)474 (88)58 (91)416 (88)0.48Etoposide, n (%)0 (0)116 (22)7 (11)109 (23)0.03Platinum, n (%)0 (0)452 (84)55 (86)397 (84)0.63Gemcitabine, n (%)0 (0)69 (13)13 (20)56 (12)0.06Vinorelbine, n (%)0 (0)138 (26)17 (27)121 (25)0.85Paclitaxel, n (%)0 (0)64 (12)6 (9)58 (12)0.51Pemetrexed, n (%)0 (0)91 (17)13 (20)78 (16)0.44Radiotherapy, n (%)0 (0)292 (54)38 (59)254 (53)0.37ICIs, n (%)0 (0)199 (37)21 (33)178 (37)0.47Hospitalisation, n (%)0 (0)153 (28)17 (27)136 (29)0.73Central venous catheter, n (%)31 (5.7)35 (7)7 (11)28 (6)0.14Lung resection as cancer treatment, n (%)0 (0)82 (15)3 (5)79 (17)0.01Length of hospital stay in weeks, median (p25, p75)0 (0)1.4 (0.4, 3.9)1.2 (0.2, 2.6)1.4 (0.4, 3.9)0.06**Abbreviations:** p25, 25^(th) percentile; p75, 75^(th) percentile; BMI, Body Mass Index; ECOG PS, Eastern Cooperative Oncology Group performance status; COPD, Chronic obstruction pulmonary disease; PPI, Proton-pump inhibitors; NSCLC, Non-small-cell lung cancer; ICIs, Immune checkpoint inhibitors.^(a)World Health Organization definition of obesity is a body mass Index over 30 kg/m^(2).^(b)within 3 months prior to the diagnosis of lung cancer.^(c)after the diagnosis of cancer."
+    },
+    {
+      "type": "heading",
+      "text": "Laboratory parameters"
+    },
+    {
+      "type": "heading",
+      "text": "At baseline"
+    },
+    {
+      "type": "paragraph",
+      "text": "At baseline, those who developed VTE during the follow-up period had significantly higher lymphocyte counts (*p* = 0.03), and marginally higher RDW (*p* = 0.07) (). The univariable Cox model showed that only baseline RDW (*p* = 0.02) was associated with VTE occurrence (Table S1).Table 2.Blood parameters at baselineParameter, median (p25, p75)All (n = 539)VTE (n = 64)No VTE (n = 475)*p* ValueHaemoglobin in g/L134 (122, 145)137 (123, 146)133 (122, 145)0.25White blood cell count in 10^(9)/L8.8 (7.2, 10.9)9.3 (7.7, 11.5)8.7 (7.2, 10.9)0.19Platelet count in 10^(9)/L286 (226, 356)291 (241, 355)286 (225, 356)0.54Red cell distribution width in %13.9 (13.3, 14.9)13.7 (13.1, 14.5)13.9 (13.3, 15.0)0.07Neutrophil count in 10^(9)/L6.01 (4.63, 8.13)6.34 (4.97, 8.37)6.00 (4.59, 8.06)0.35Lymphocyte count in 10^(9)/L1.60 (1.19, 2.07)1.80 (1.36, 2.18)1.58 (1.16, 2.04)0.03Monocyte count in 10^(9)/L0.70 (0.55, 0.92)0.71 (0.61, 0.93)0.70 (0.54, 0.92)0.24Total bilirubin in µmol/L8 (6, 11)8 (5, 9)8 (6, 11)0.10Alanine aminotransferase in U/L19 (13, 28)20 (14, 27)19 (13, 29)0.57Alkaline phosphatase in U/L88 (72, 114)93 (74, 118)88 (71, 114)0.53Gamma-glutamyl transferase in U/L37 (24, 72)42 (23, 67)37 (24, 72)0.85Albumin in g/L39 (36, 42)40 (37, 41)39 (36, 42)0.97Corrected total calcium in mmol/L2.43 (2.35, 2.51)2.43 (2.36, 2.50)2.43 (2.34, 2.51)0.94"
+    },
+    {
+      "type": "heading",
+      "text": "Longitudinal trajectories of parameters"
+    },
+    {
+      "type": "paragraph",
+      "text": "The longitudinal data showed all the haematological parameters of interest significantly changed over time (*p* < 0.001 for all, Table S2). Those who received lung resection treatment were more likely to have higher haemoglobin levels and lower RDW; contrarily, those who received chemotherapy were more likely to have lower haemoglobin levels and higher RDW. Furthermore, the chemotherapy receivers were more likely to have thrombocytopenia and neutropenia, while ICIs receivers were likely to have higher platelet counts."
+    },
+    {
+      "type": "paragraph",
+      "text": "The longitudinal data also showed the levels of bilirubin and albumin significantly decreased over time (*p* = 0.02 and 0.004, respectively, Table S2). Those who had lung resection treatment and received ICIs instead of chemotherapy were more likely to have higher albumin levels, while none of these treatments had an impact on bilirubin levels."
+    },
+    {
+      "type": "heading",
+      "text": "Covariates as predictors for VTE risk"
+    },
+    {
+      "type": "paragraph",
+      "text": "In univariable Cox regression of covariates as predictors of VTE risk, receiving gemcitabine (csHR 1.84, 95% CI 1.00, 3.37; *p* = 0.05) or proton-pump inhibitors (csHR 1.80, 95% CI 1.11, 2.94; *p* = 0.02) was associated with a higher risk of VTE, while treatment with lung resection reduced VTE risk (csHR 0.22, 95% CI 0.07, 0.70, *p* = 0.01) or per 1% higher baseline RDW (csHR 0.80, 95% CI 0.67, 0.97, *p* = 0.02) (Table S1). There was no multicollinearity identified. Then, in multivariable Cox regression, the final model included receiving lung resection as the only covariate for adjustment in joint models for VTE risk (Table S3), with excluding use of proton-pump inhibitors due to the rule of parsimony and excluding baseline RDW due to sample size reduction (n = 513). A sensitivity analysis adjusting for proton-pump inhibitors and baseline RDW was performed afterwards."
+    },
+    {
+      "type": "heading",
+      "text": "Joint models of longitudinal parameters and time-to-event"
+    },
+    {
+      "type": "paragraph",
+      "text": "Univariable joint models for VTE risk with adjustment for receiving lung resection were fitted for each parameter of interest except ALT, ALP, GGT and corrected total serum calcium, as they did not show a significant change over the follow-up time. The longitudinal trajectories of platelet count, RDW, lymphocyte count, and total bilirubin, respectively, did not show a significant association with VTE occurrence (). Multicollinearity was discovered between WBC, neutrophil count, and monocyte count. WBC was highly correlated to neutrophil count (r = 0.90) and monocyte count (r = 0.90), and so were neutrophil count and monocyte count (r = 0.81) at baseline. The correlations were substantially moderate-high in the following measurements. Therefore, each of these parameters was included in the multivariable analysis at once. The results showed that only decreased albumin per g/L was significantly associated with VTE risk (csHR 1.16, 95% CI 1.08, 1.25) *p* < 0.001) ().Table 3.The joint models of parameter with cause-specific competing risk regression for VTE risk with adjustment for receiving lung resection for cancer treatmentSet of covariatesUnivariable joint modelMultivariable joint modelWBC modelNeutrophil count modelMonocyte count modelcsHR95% CI*p* valuecsHR95% CI*p* valuecsHR95% CI*p* valuecsHR95% CI*p* valueReceiving lung resection0.280.09, 0.880.030.210.02, 1.220.090.190.02, 1.030.060.230.03, 1.220.09\n*Longitudinal parameter*\ncsHR95% CI*p* value​​​​​​​​​Haemoglobin per g/L increase0.960.94, 0.98< 0.0011.030.99, 1.200.091.060.99, 1.120.061.050.99, 1.160.16White blood cell count per 10^(9)/L increase1.061.02, 1.09< 0.0011.020.99, 1.050.06​​​​​​Platelet count per 10× 10^(9) increase1.001.00, 1.000.38​​​​​​​​​Red cell distribution width per % increase1.070.59, 1.940.83​​​​​​​​​Neutrophil count per 10^(9)/L increase1.361.24, 1.48< 0.001​​​1.040.90, 1.160.51​​​Lymphocyte count per 10^(9)/L increaseFailed modelling​​​​​​​​​Monocyte count per 10^(9)/L increase6.961.81, 21.20.004​​​​​​1.260.40, 3.240.62Albumin per g/L decrease1.161.08, 1.25< 0.0011.641.27, 3.27< 0.0011.701.24, 2.32< 0.0011.641.24, 2.50< 0.001Total bilirubin per µmol/L increase1.030.96, 1.110.34​​​​​​​​​Abbreviations: csHR, cause-specific hazard ratio.*The covariate coefficient was consistently significant across the univariable joint models for each blood parameter, with varying magnitudes, and the specific coefficient reported here was derived from the longitudinal serum albumin analysis."
+    },
+    {
+      "type": "heading",
+      "text": "Sensitivity analysis"
+    },
+    {
+      "type": "paragraph",
+      "text": "A sensitivity analysis was done in the subgroup of 511 participants who recorded use of proton pump inhibitors and baseline RDW, and the longitudinal albumin showed a robust association with VTE (csHR 1.18, 95% CI 1.09, 1.27) with the adjustment for lung resection treatment, proton pump inhibitors and baseline RDW."
+    },
+    {
+      "type": "heading",
+      "text": "Personalised prediction of VTE risk based on albumin trajectory"
+    },
+    {
+      "type": "paragraph",
+      "text": "The joint model of longitudinal serum albumin, adjusted for lung resection treatment, could potentially provide personalised predictions of VTE risk. Figure S1 shows two examples of dynamically assessed VTE risks for two individual patients. A male with lung squamous cell carcinoma had three measurements of serum albumin above 40 g/L. The last measurement of blood test was at approximately 6 months (172 days) after baseline, and the model estimated a VTE risk of 2.1% (95% CI 0.7%, 4.3%) over the subsequent 6 months or so (366 - 172 = 194 days). This man did not develop VTE within the 12-month maximal follow-up period (366 days) (top panel). A female with lung large cell neuroendocrine carcinoma had a normal serum albumin level around 40 g/L at baseline and 76 days after, which dropped out of the normal range to 29 g/L at 156 days after baseline. The model estimated an approximate 6-month (365 – 156 = 209 days) VTE risk of 38.7% (95% CI 24.8%, 53.9%) and the woman subsequently developed a jugular vein thrombus at 253 days after baseline (equivalent 97 days after the last blood test) (bottom panel)."
+    },
+    {
+      "type": "heading",
+      "text": "Discussion"
+    },
+    {
+      "type": "paragraph",
+      "text": "This study sought to investigate the longitudinal trajectories of routinely tested haematological and biochemical parameters during the first year post cancer diagnosis and their associations with VTE. The findings revealed that all haematological parameters were dynamic during follow-up time, while among the biochemical tests, only bilirubin and albumin levels changed over time. Also, the univariable analysis using joint models revealed that increased neutrophil counts and decreased albumin levels over time were predictive of VTE risk, but only albumin remained significant in the multivariable analysis."
+    },
+    {
+      "type": "paragraph",
+      "text": "To our knowledge, this is the first study reporting a predictive ability of VTE risk for longitudinal albumin levels, although there are studies which have reported such an association for baseline albumin levels in patients with cardiovascular disease, or cancer, particularly lung cancer. Our findings suggest the usefulness of albumin as a typical baseline risk predictor as well as longitudinal trajectory risk predictor. A previous study by our team on this cohort showed that serum albumin levels at baseline are associated with VTE risks. In the current study, we found that longitudinal albumin levels measured within one year after the diagnosis of lung cancer, rather than baseline levels, were predictive of VTE risk. This finding does not contradict our previous study’s finding and could be justified by participant selection. Participants who did not record the repeated measurements of any parameters after the cancer diagnosis were excluded, including those developing VTE or died early after cancer diagnosis. Those included in this longitudinal analysis were VTE-free within the first three months of entering the study, and their propensity to develop VTE increased if longitudinal albumin levels decreased over time. Therefore, the longitudinal laboratory parameters could be used for medium-to long-term (3-12 months) VTE prediction, while the baseline parameters could be useful for predicting short-term (≤ 3 months) VTE risk since the diagnosis of lung cancer."
+    },
+    {
+      "type": "paragraph",
+      "text": "The findings of this study also suggested an area for future research to improve VTE risk scores in cancer patients. The most commonly used Khorana score was reported with a low sensitivity of 23.4% for predicting VTE in patients with cancer (mixed group of cancers); meanwhile, other researchers have argued that the Khorana score is static using baseline data while the parameters, such as haemoglobin level, WBC and platelet count, might change over time. Therefore, van Es suggested performing risk score updates with repeat measurements of the parameters during follow-up to overcome this issue. However, the systematic review by Roy et al. revealed that only baseline WBC counts > 11 × 10^(9)/L, measured at the time of cancer diagnosis, was related to VTE risk. Consistently, the current study did not provide evidence of an association over time between VTE risk and the parameters that are included in the Khorana score and CONKO score as VTE predictors, specifically haemoglobin, WBC, and platelet count. Therefore, it is less likely to be useful for reassessing VTE risk over time by using the existing static VTE risk scores (e.g., the Khorana score). Instead, dynamic risk scores based on longitudinal trajectories could be a focus in future investigations."
+    },
+    {
+      "type": "paragraph",
+      "text": "Notably, there was a prothrombotic effect of PPI observed in this study, although the sensitivity analysis adjusting for PPI use showed a robust association between longitudinal albumin levels and VTE risk. The association between PPI use and higher VTE risk was also reported in the large prospective cohort study of UK Biobank data, revealing that PPI use increased VTE risk by 36% (95% CI 24%, 50%) in general population. While the mechanisms of this association are not known, some pre-clinical studies on animal models demonstrated PPI use might elevate plasma asymmetric dimethylarginine (ADMA) level and reduce nitric oxide (NO) levels, impairing endothelium-dependent vasodilation that leads to increased cardiovascular disease risk. It was also discovered that PPI inhibited V-type ATPase proton pump and its prothrombotic effect was dose-dependent in co-medication with estrogen. Therefore, further investigations on mechanisms in human and direct evidence from randomised controlled trials are needed, especially in people with cancer."
+    },
+    {
+      "type": "paragraph",
+      "text": "This longitudinal study has some strengths. Firstly, the parameters studied are all routinely tested and thus more applicable for VTE risk assessment in clinical practice. Although the haemostatic biomarker D-dimer has been reported in the association of its longitudinal trajectory with VTE risk in patients with active cancer, it is not routinely tested for assessing future VTE risk, and thus its clinical application is restricted. Secondly, the joint model we used accounts for both the dynamic changes of the parameters in the population with lung cancer through the mixed linear sub-model and the competing time-to-events using the cause-specific hazards sub-model. As a result, the joint model of these two sub-models can estimate the association between the longitudinal parameters and VTE risk with correction for the competing risk death in the study population. This study contributes to the currently scant literature on longitudinal changes in routine parameters and their association with VTE risk in the context of cancer."
+    },
+    {
+      "type": "paragraph",
+      "text": "The main limitation of this study was the retrospective nature of the study. The selection of the study group was restricted by the availability of multiple measurements of the parameters of interest over the follow-up period. This might have introduced a selection bias, as the requirement for repeated laboratory measurements may have preferentially included patients with more frequent follow-up visits or more severe illnesses with longer hospitalisations The requirement for serial blood parameters measurements necessarily excluded patients who developed VTE before repeating blood tests, which also introduced selection bias. As a result, the study population may not be fully representative of all eligible patients, which could potentially influence the observed associations, limit the generalisability of the findings, and require new models in clinical scenarios where prediction of early VTE events is a primary objective. Another limitation is the single-centre nature of our study and perhaps suggests that the study should be confirmed in larger populations from multiple centres. Also, longitudinal estimated glomerular filtration rate (eGFR) measurements were not retrieved for the investigation of their association with VTE, as the documented incidence of chronic kidney disease in this cohort was low and too few VTE events occurred in those with chronic kidney disease (n = 2). However, studies have shown the decreased eGFR predicted higher risks of VTE^(,); therefore, the longitudinal kidney function test parameters need to be studied for their potential predictive value for VTE in patients with cancer. To the best of our knowledge, this is the first study to report an association between longitudinal albumin levels and VTE in patients with lung cancer. Further studies are suggested to assess the generalisability and applicability of the results to the broader population with lung cancer."
+    },
+    {
+      "type": "heading",
+      "text": "Conclusion"
+    },
+    {
+      "type": "paragraph",
+      "text": "In this study, we demonstrated the significant changes of haemoglobin, WBC, platelet counts, RDW, neutrophil counts, lymphocyte counts, monocyte counts, bilirubin and albumin levels in ambulatory patients with lung cancer over the follow-up period of up to 12 months from the diagnosis of cancer. However, only the longitudinal decline in albumin levels was found to have a significant association with the VTE risk in this population. Joint modelling of longitudinal trajectories and time-to-event data with competing risks provided new evidence for medium-to long-term VTE risk assessment in patients after lung cancer diagnosis, although further validation and investigation are needed."
+    },
+    {
+      "type": "heading",
+      "text": "Supplemental Material"
+    }
+  ]
+}
