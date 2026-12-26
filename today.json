@@ -1,0 +1,154 @@
+{
+  "id": "PMC13890696",
+  "title": "Photocatalytic Reductive Elimination From a Main Group Center",
+  "journal": "Angewandte Chemie (International Ed. in English)",
+  "fetch_date": "2026-12-26",
+  "publish_date": "2026-11-13",
+  "authors": [
+    "Matthew P. Mundy",
+    "Péter R. Nagy",
+    "Imre Pápai",
+    "Daniel J. Scott"
+  ],
+  "license": "This is an open access article under the terms of the http://creativecommons.org/licenses/by/4.0/ License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.",
+  "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13890696/",
+  "abstract": "The development of “transition metal‐like” reactivity using earth‐abundant p‐block elements is one of the most prominent and challenging goals of contemporary main group chemistry. This difficulty is exemplified by the key, catalytically relevant bond‐forming step of reductive elimination which, while often facile for transition metals, is very difficult to achieve for most main group elements. Efforts to bridge this gap have typically focused on delicate tailoring of electronic structure, supporting ligands, and coordination geometry, a task that is conceptually difficult and synthetically demanding. In this study, we demonstrate an alternative approach. We show that photocatalytic reductive elimination from an already well‐known P(V) complex can be achieved rapidly and under mild conditions, via a transient oxidation strategy analogous to “oxidatively induced reductive elimination”. This concept has previously been applied only to transition metal complexes but is now extended to the field of main group chemistry. These results demonstrate a simple, easily accessible, but potentially very powerful new strategy for ‘turbocharging’ transition metal‐like reactivity at a main group center. Thus, they provide a valuable new tool for the ongoing pursuit of transition metal‐like catalysis using main group elements.",
+  "content": [
+    {
+      "type": "heading",
+      "text": "Introduction"
+    },
+    {
+      "type": "paragraph",
+      "text": "The development of “transition metal‐like” (TM‐like)—and especially precious metal‐like (PM‐like)—catalytic reactivity is one of the grand challenges of contemporary main group chemistry [, , , ], motivated both by fundamental academic curiosity and the hope of discovering cheaper and more sustainable alternatives to current PM catalysts [, ], which suffer from significant concerns around scarcity, toxicity, and insecurity of supply [, , , ]. Due to the latter goal, attention has particularly focused on mimicking the key set of steps common to most PM catalytic cycles (Scheme ): oxidative addition (OA), transmetalation/ligand metathesis (LM), and reductive elimination (RE) []."
+    },
+    {
+      "type": "image",
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0a02/13890696/d3eb576641e5/ANIE-65-e9244932-g004.webp",
+      "caption": "SCHEME 1 (a) A generic PM catalytic cycle consisting of OA, LM, and RE. (b) Oxidatively induced RE as reported for certain TM complexes. (c) Photocatalytic RE from a generic main group center (E) as reported herein. PC = generic photocatalyst."
+    },
+    {
+      "type": "paragraph",
+      "text": "Unfortunately, achieving this cycle with main group elements is extremely challenging, and despite extensive recent efforts only a handful of successful examples have been reported [, , , , , , , ]. This is despite the significant progress that has been made in the design of main group complexes whose unusual oxidation states, geometries, and/or supporting ligands enable some—but crucially not all—of the requisite PM‐like steps to be achieved [, , , , , , , , ]. In particular, while there now exist many examples of unsaturated, low‐valent, and/or low oxidation state main group complexes that are well primed to engage in formal OA‐type reactions, achieving formal RE with these same motifs is rarely possible, as stereoelectronic influences that bias a complex toward the former will simultaneously disfavor the latter []. Moreover, accessing these complexes also tends to be synthetically demanding, as high chemical sensitivity leads to promiscuous side‐reactivity and the corresponding need for elaborate stabilizing ligands. Given these difficulties, there would be great value in identifying alternative strategies for achieving TM‐like reaction steps at main group centers, and for RE especially. Ideally these would be conceptually simple, experimentally practical, and easy to realize synthetically."
+    },
+    {
+      "type": "paragraph",
+      "text": "Despite these demanding criteria, we anticipated that this goal might be achievable via transient oxidation of simple main group complexes (Scheme ). “Oxidatively induced reductive elimination” (OIRE) has been studied in the context of TM chemistry where it is intuitively simple, since a more oxidized complex should be more prone to reduction (including via RE). However, to our knowledge, this concept has never been extended to main group systems, likely due to the well‐known reluctance of most main group elements to engage in the necessary one‐electron oxidation state changes. Nevertheless, we anticipated that main group OIRE might be achieved via ligand‐centered oxidation (vide infra) [, , ], which has some precedent in the context of d^(0) TM chemistry [, , , ]. Even more ambitiously, we also anticipated that this OIRE might be achieved via photoredox catalysis (PRC) [, , , ]. Conventional, stoichiometric OIRE generates “over‐oxidized” product complexes that are poorly suited to further oxidative steps such as OA. In contrast, catalytic OIRE via PRC should furnish complexes in the oxidation states that would be needed for further turnover ([E*^(n)*]^(•+) vs. E*^(n)*, respectively, in Scheme )."
+    },
+    {
+      "type": "paragraph",
+      "text": "If successful, this concept would furnish a simple new strategy for inducing main group element centered RE (Scheme ). Notably, despite its enormous current prominence in organic synthesis [, ], applications of PRC in inorganic chemistry remain remarkably underdeveloped [, , , , ]."
+    },
+    {
+      "type": "heading",
+      "text": "Results and Discussion"
+    },
+    {
+      "type": "paragraph",
+      "text": "A simple pincer phosphine complex, **1**, was identified as an ideal model system to test this concept (structure in Scheme ) []. Easily synthesized via condensation of the straightforward pro‐ligand with PCl_(3), the thermal reactivity of **1** has already been well studied [, , ]. In particular, the Radosevich group has shown that **1** is a rare example of a main group complex able to mediate a full OA/LM/RE synthetic cycle []. However, the RE step of this cycle requires extremely forcing conditions (160°C, 7 days) precluding any potential catalytic applications. Since this is an ideal example of PM‐like main group catalysis being prevented by a difficult RE step, RE of Ar–H from **1**•(H)(Ar) (Ar = tetrafluoropyridyl; see Scheme  for full structure) provides a perfect—and, unusually, quantitative—point of direct comparison for the proposed photocatalytic strategy versus purely thermal RE. Crucially, **1** also features a redox‐active α‐diamide/diimine ligand motif, which we anticipated could facilitate the necessary single electron oxidation steps, thus avoiding the need for oxidation to be localized directly on the recalcitrant P(V) center [, , , , ]."
+    },
+    {
+      "type": "image",
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0a02/13890696/3a278284182e/ANIE-65-e9244932-g003.webp",
+      "caption": "SCHEME 2 A previously reported OA/LM/RE synthetic cycle mediated by **1** [] and photocatalytic OIRE investigated herein."
+    },
+    {
+      "type": "paragraph",
+      "text": "Investigations into the proposed strategy began with CV analysis of the starting complex **1**•(H)(Ar). Initial experiments in THF with Bu_(4)NPF_(6) electrolyte led to complex traces (see SI, Section ), possibly due to side‐reactions with PF_(6)\n^(−) (vide infra). However, repeat experiments using the more robust electrolyte Bu_(4)NBAr^(F)\n_(4) (Ar^(F) = 3,5‐bis‐(trifluoromethyl)phenyl) showed a much better‐defined oxidation wave at *E*\n^(ox)\n_(1/2) = 0.52 V vs. Fc/Fc^(+) (Fc = ferrocene). This feature remained irreversible at scan rates as high as 500 mV/s, consistent with initial oxidation being followed by an extremely rapid, irreversible chemical step, in line with expectations of rapid OIRE."
+    },
+    {
+      "type": "paragraph",
+      "text": "With the feasibility of **1**•(H)(Ar) oxidation at relatively mild potentials thus established, the reactivity of **1**•(H)(Ar) toward a selection of stoichiometric oxidants was tested, to confirm the viability of the proposed OIRE step. Satisfyingly, these reactions led to consistent formation of the expected Ar–H RE product (regardless of the structure of the oxidant), which could be easily detected and quantified via ^(1)H and ^(19)F NMR spectroscopy, fully in line with our predictions (Scheme ; for full details see SI, Section ). Product formation was observed even for weak oxidants (e.g., Fc^(+) and Ag^(+)) where oxidation of **1**•(H)(Ar) should be formally disfavored by up to ∼0.5 V []. This is consistent with a transient, reversible initial redox event being followed by an irreversible, downhill step (in this case RE). Similar “redox‐then‐fragmentation” reactions have been reported to occur despite initial electron transfer barriers as high as 1 V []."
+    },
+    {
+      "type": "image",
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0a02/13890696/0f2174300abf/ANIE-65-e9244932-g009.webp",
+      "caption": "SCHEME 3 (a) OIRE of Ar–H from **1**•(H)(Ar) using stoichiometric oxidants; and (b) comparative NOPF_(6) oxidation of **1**•(H)(Ar) and **1**. Magic blue = Ar’_(3)NSbCl_(6) (Ar’ = 4‐bromophenyl), Cp = cyclopentadienyl. Yields determined by quantitative ^(19)F NMR spectroscopy."
+    },
+    {
+      "type": "paragraph",
+      "text": "^(31)P{^(1)H} NMR analysis of these reactions gave more varied results. While the open‐shell byproduct expected from these reactions, **1**\n^(•+), should be NMR‐silent, several different diamagnetic P‐containing byproducts were actually observed, depending on the oxidant. However, closer inspection suggests that these mostly originate from downstream side‐reactions of the highly reactive **1**\n^(•+) with oxidant counter‐anions such as PF_(6)\n^(−) and SbCl_(6)\n^(−), generating new products such as **1**•F_(2) (cf. Figures  to ). For example, reaction of **1**•(H)(Ar) with NOPF_(6) at low temperature (−30°C) led to immediate formation of Ar–H, accompanied by a featureless ^(31)P{^(1)H} NMR spectrum and vivid blue‐green color presumably attributable to **1**\n^(•+). Only upon warming to room temperature did this color disappear, and ^(31)P{^(1)H} NMR signals consistent with P–F activation begin to be detected. Crucially, identical observations (except for formation of Ar–H) were made upon independent oxidation of **1** under the same conditions, supporting this interpretation (Scheme ). These results are thus fully consistent with oxidatively triggered RE, as targeted (for full details see SI, Section S)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Having confirmed the feasibility (and ease) of the targeted OIRE, a full photocatalytic RE reaction was then pursued. Gratifyingly, simple blue LED irradiation of a MeCN solution of **1**•(H)(Ar) and the common organic photocatalyst **4CzIPN** (whose structure is shown in Scheme ) led to clear formation of both desired products, with Ar–H and **1** each detected by multinuclear NMR spectroscopy, fully in line with our mechanistic rationale. Near‐complete conversion (89% Ar–H, 81% **1**; determined by quantitative ^(19)F and ^(1)H NMR spectroscopy, respectively) was achieved within only 2 h (Scheme ). The reaction in MeCN is also very clean, with no evidence of decomposition of either **4CzIPN** or the **1** motif (for full details see SI, Section ). The latter suggests that the ‘return’ electron transfer from **4CzIPN**\n^(•−) to **1**\n^(•+) after RE is able to effectively out‐compete any **1**\n^(•+) decomposition processes (cf. downstream side‐reactions when using stoichiometric oxidants), highlighting the advantage offered by PRC of inducing only transient substrate oxidation. Control reactions showed that no reaction occurs in the absence of either **4CzIPN** or light, confirming a photocatalytic mechanism, and quenching of the ***4CzIPN** excited state by **1**•(H)(Ar) was also confirmed, via fluorescence measurements (see SI, Section ). The complexes **1**•(H)(Ar) and **1** also both lack UV–vis absorptions in the visible region, further precluding direct photoexcitation as a significant pathway (as has been reported for some other phosphorus pincer complexes) [, , ]."
+    },
+    {
+      "type": "image",
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0a02/13890696/214e41f48112/ANIE-65-e9244932-g002.webp",
+      "caption": "SCHEME 4 Photocatalytic RE of Ar–H from **1**•(H)(Ar) using: (i) **4CzIPN** or (ii) **4DPAIPN** as the photocatalyst."
+    },
+    {
+      "type": "paragraph",
+      "text": "The PRC‐induced RE could be accelerated yet further by modification of the photocatalyst motif. Replacing **4CzIPN** with the very similar organic photocatalyst **4DPAIPN** (whose structure is shown in Scheme ) allowed near complete conversion (96% Ar−H, 81% **1**) to be achieved in just 30 min. Use of this photocatalytic protocol thus enables RE to occur with a >99% reduction in reaction time versus the previously reported, purely thermal reaction, alongside a simultaneous ∼140°C reduction in reaction temperature, clearly illustrating the ability of PRC to dramatically ‘turbocharge’ an otherwise stubborn main group RE step. The reason for the improved performance with **4DPAIPN** over **4CzIPN** is not certain, but no evidence for in situ photocatalyst decomposition was observed over the reaction timescales, suggesting this is unlikely to be a significant contribution. Instead, relevant factors may include slight differences in excited state/TADF lifetimes (TADF = thermally activated delayed fluorescence), excited state redox potentials, and/or rates of back‐electron transfer from **4CzIPN**\n^(•−)/**4DPAIPN**\n^(•−) to [**1**•(H)(Ar)]^(•+) (which will compete with the desired RE from [**1**•(H)(Ar)]^(•+))."
+    },
+    {
+      "type": "paragraph",
+      "text": "Alongside **1**•(H)(Ar), analogous photocatalytic RE could also be achieved for the related complex derived from octafluorotoluene, **1**•(H)(Ar^(2)), under identical conditions (Ar^(2) = heptafluoro‐4‐tolyl; see Scheme  for full structure). Excellent conversion to **1** and Ar^(2)–H (83% and 96% respectively, determined by quantitative ^(19)F and ^(1)H NMR spectroscopy) was achieved in 6.5 h using 10 mol% **4CzIPN**, which is only slightly slower than the previous reaction using **1**•(H)(Ar). In contrast, a more significantly decreased rate for **1**•(H)(Ar^(2)) relative to **1**•(H)(Ar) was observed using **4DPAIPN**, with an 82% yield of Ar^(2)–H being achieved in 4.5 h alongside a lowered yield of **1** (for full reaction details and additional discussion see SI, Section ). The generally reduced rate of RE from **1**•(H)(Ar^(2)) relative to **1**•(H)(Ar) contrasts with the opposite trend observed in the previously studied purely thermal reaction, providing an initial hint that the two processes might proceed via divergent mechanisms (vide infra)."
+    },
+    {
+      "type": "image",
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0a02/13890696/9458b716d3d4/ANIE-65-e9244932-g005.webp",
+      "caption": "SCHEME 5 Photocatalytic RE of Ar^(2)–H from **1**•(H)(Ar^(2)) using: (i) **4CzIPN** or (ii) **4DPAIPN** as the photocatalyst."
+    },
+    {
+      "type": "paragraph",
+      "text": "These results provide clear validation both for the concept of main group OIRE and for the ability of PRC to efficiently mediate this transformation, and to shed further light on this proof of concept we have also performed some preliminary mechanistic investigations. In their original report, Radosevich and colleagues proposed, on the basis of kinetic and crossover experiments, that thermal RE from **1**•(H)(Ar) occurs in a concerted, monomolecular, first‐order fashion, with DFT calculations predicting a transition state free energy of +37.3 kcal mol^(−1). This barrier is practically reproduced by our own approach (Scheme ; for full methodology details, see SI, Section ), in which computations were carried out at the ωB97X‐D/6‐311++G(3df,3pd)//ωB97X‐D/6‐311G(d,p) level of DFT and solvent effects were incorporated using the SMD solvation model (using acetonitrile as solvent to match experimental conditions; all energy values reported herein refer to solution‐phase Gibbs free energies). However, we were also able to identify an alternative, lower energy pathway (31.3 kcal mol^(−1) barrier; Scheme ) involving tautomerization of **1**•(H)(Ar) from P(V) to P(III), accompanied by formal H^(+) transfer from P to N (analogous tautomerization via ligand non‐innocence has been reported for other **1**•(H)(X) complexes) []. Intramolecular protonolysis of the P─Ar bond then furnishes Ar–H and **1**. These calculations suggest that thermal RE from **1**•(H)(Ar) is in fact likely a stepwise rather than a fully concerted process, in contrast with previous proposals."
+    },
+    {
+      "type": "image",
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0a02/13890696/c2d59e513673/ANIE-65-e9244932-g008.webp",
+      "caption": "SCHEME 6 Calculated pathways for RE. (a) Concerted monomolecular, from **1**•(H)(Ar). (b) Stepwise monomolecular from **1**•(H)(Ar). (c) Stepwise monomolecular from [**1**•(H)(Ar)]^(•+). C atoms in calculated structures shown in grey, H white, N blue, F green, and P orange."
+    },
+    {
+      "type": "paragraph",
+      "text": "As expected, a lower barrier height of 29.4 kcal mol^(−1) was calculated for formal RE from oxidized [**1**•(H)(Ar)]^(•+) in MeCN via an analogous tautomerization‐assisted pathway. (Spin density calculations also confirm that oxidation of **1**•(H)(Ar) is localized almost exclusively on the pincer ligand, rather than the Ar moiety or P─H bond; see SI, Section ). However, this decrease is modest, and the barrier is still significantly higher than would be expected for a reaction occurring readily at room temperature, suggesting that photocatalyzed RE via [**1**•(H)(Ar)]^(•+) does not in fact follow a mechanism directly analogous to that of the purely thermal reaction []."
+    },
+    {
+      "type": "paragraph",
+      "text": "Experimental support for this conclusion has been provided by several initial mechanistic test reactions. First, investigation of the deuterium‐labeled isotopologue **1**•(D)(Ar) shows a large primary kinetic isotope effect (KIE, *k*\n_(H)/*k*\n_(D) = 3.6; see Scheme  and SI, Section ). This is consistent with P–D/P–H cleavage during the rate limiting transition state which, given the radical character of the photocatalytic reaction, could plausibly occur not only heterolytically but also via formally homolytic pathways not easily accessible in the purely thermal reaction. Indeed, this large KIE is very different from the much smaller value reported for the thermal reaction (*k*\n_(H)/*k*\n_(D) = 1.17), consistent with a change in mechanism []. Second, crossover experiments performed using a mixture of **1**•(D)(Ar) and **1**•(H)(Ar^(2)) show clear incorporation of deuterium into both RE products (Ar–D and Ar^(2)–D; Scheme ). This observation seemingly rules out a simple mononuclear pathway and suggests a bimolecular reaction mechanism may instead be operative. Given that under photoredox conditions transiently generated [**1**•(H)(Ar)]^(•+) should only be present in trace concentrations, we tentatively suggest that this is unlikely to involve direct reaction between two equivalents of [**1**•(H)(Ar)]^(•+) (which would also be disfavored Coulombically) and may instead involve a reaction between one equivalent of [**1**•(H)(Ar)]^(•+) and one equivalent of un‐oxidized **1**•(H)(Ar) (Scheme )."
+    },
+    {
+      "type": "image",
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0a02/13890696/581f61166599/ANIE-65-e9244932-g007.webp",
+      "caption": "SCHEME 7 Isotope labelling experiments including: (a) primary kinetic isotope effect *k*\n_(H)/*k*\n_(D) = 3.6 observed for PRC‐induced RE from **1**•(H/D)(Ar) and (b) isotope label crossover experiments between **1**•(D)(Ar) and **1**•(H)(Ar^(2)) producing both non‐crossover and crossover products in contrast to the purely thermal mechanism where crossover products are not observed. This was confirmed by ^(19)F and ^(2)H NMR spectroscopy (see SI, Section )."
+    },
+    {
+      "type": "image",
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0a02/13890696/812bd2410f0d/ANIE-65-e9244932-g001.webp",
+      "caption": "SCHEME 8 Proposed outline mechanism of photocatalytic OIRE of Ar–H from **1**•(H)(Ar)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Attempts to further clarify the mechanism of this RE step via more detailed kinetic and DFT analysis are ongoing and will be reported in due course. However, initial experiments show complex kinetic behavior. This includes product inhibition, which can be attributed to competitive ***4CzIPN** quenching by product **1** (which retains the oxidizable ligand framework from the substrate **1**•(H)(Ar)), which has been confirmed by fluorescence quenching (see SI, Section )."
+    },
+    {
+      "type": "heading",
+      "text": "Conclusion"
+    },
+    {
+      "type": "paragraph",
+      "text": "In summary, we have proposed herein a new photoredox catalytic strategy for achieving facile RE at main group centers; a crucial component of most PM‐like catalytic cycles that is normally very challenging to achieve with p‐block elements. This new strategy is conceptually and experimentally simple but highly effective, as demonstrated by a proof‐of‐concept test system where a >99% reduction in reaction time was achieved while also completely eliminating the need for high temperatures. Key to this success is the use of a redox‐non‐innocent ligand backbone to facilitate transient oxidation. Indeed, these results imply that OIRE at main group centers may in general be less “innocent” than for TM complexes (where oxidation can usually occur directly at the metal, without direct ligand involvement). Fortunately, non‐innocent ligands are ubiquitous in modern main group chemistry, suggesting that—while this initial study may have focused specifically on Ar–H elimination from **1**•(H)(Ar)—this concept can likely be extrapolated to a much wider variety of main group complexes in future. Indeed, investigations into the generality of PRC‐mediated OIRE at a broader range of main group centers are currently ongoing in our laboratory, alongside further mechanistic studies, and the development of main group/PRC co‐catalytic cycles that incorporate photocatalytic RE alongside OA and LM steps."
+    },
+    {
+      "type": "heading",
+      "text": "Author Contributions"
+    },
+    {
+      "type": "paragraph",
+      "text": "**Matthew P. Mundy**: writing – review and editing, writing – original draft, and investigation. **Péter R. Nagy**: writing – review and editing, and investigation. **Imre Pápai**: investigation, supervision, writing – review and editing, and funding acquisition. **Daniel J. Scott**: conceptualization, supervision, funding acquisition, writing – review and editing, and writing – original draft."
+    },
+    {
+      "type": "heading",
+      "text": "Conflicts of Interest"
+    },
+    {
+      "type": "paragraph",
+      "text": "The authors declare no conflicts of interest."
+    },
+    {
+      "type": "heading",
+      "text": "Supporting information"
+    }
+  ]
+}
